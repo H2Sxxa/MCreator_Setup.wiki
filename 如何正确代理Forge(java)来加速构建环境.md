@@ -29,7 +29,7 @@ https://zekerzhayard.gitbook.io/minecraft-forge-gou-jian-kai-fa-huan-jing-wang-l
 
 总之,代理端口得是127.0.0.1:1080
 
-或者你可以修改proxifier配置
+或者你可以修改proxifier配置，更改proxifier的代理地址为你自身代理软件的地址
 
  - 打开proxifier
  - 点击profile
