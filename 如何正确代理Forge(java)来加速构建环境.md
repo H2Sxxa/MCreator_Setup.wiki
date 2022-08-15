@@ -41,7 +41,7 @@ https://zekerzhayard.gitbook.io/minecraft-forge-gou-jian-kai-fa-huan-jing-wang-l
 
 https://github.com/ender-zhao/Clash-for-Windows_Chinese/releases
 
-安装后你需要使用自己的代理订阅,并且在首页勾选**开启TUN模式**
+安装后你需要使用自己的代理订阅,并且在首页勾选**TUN模式**
 
 然后重新启动MCreator即可
 
